@@ -6,7 +6,7 @@ I was Chief Software Architect of [SwiftKey](https://en.wikipedia.org/wiki/Micro
 
 ### Publications
 
-* [Seven Concurrency Models: When Threads Unravel](https://pragprog.com/titles/pb7con/seven-concurrency-models-in-seven-weeks/)
+* [Seven Concurrency Models in Seven Weeks: When Threads Unravel](https://pragprog.com/titles/pb7con/seven-concurrency-models-in-seven-weeks/)
 * [Debug It!: Find, Repair, and Prevent Bugs in Your Code](https://pragprog.com/titles/pbdp/debug-it/)
 * [Extending JScript](https://www.drdobbs.com/jvm/extending-jscript/184410820)
 * [Global Synchronisation in Linda](https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.4330060603)
